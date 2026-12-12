@@ -191,7 +191,7 @@ img, svg { display: block; max-width: 100%; }
   display: flex;
   flex-wrap: wrap;
   align-items: center;
-  justify-content: space-between;
+  justify-content: center;
   gap: var(--space-md);
 }
 
@@ -212,6 +212,13 @@ img, svg { display: block; max-width: 100%; }
   background: var(--c-primary);
   color: var(--c-on-primary);
 }
+.brand__logo {
+  width: 40px;
+  height: 40px;
+  flex-shrink: 0;
+  border-radius: var(--radius-md);
+  object-fit: cover;
+}
 .brand__text { display: flex; flex-direction: column; }
 
 /* --- Hero / vitrin --- */
@@ -220,21 +227,35 @@ img, svg { display: block; max-width: 100%; }
   padding-bottom: var(--space-section);
 }
 .hero__top {
-  display: grid;
-  grid-template-columns: 1fr;
-  align-items: end;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
   gap: var(--space-lg);
   margin-bottom: var(--space-xl);
 }
+/* Başlık ortalı; açıklama ortalanmış blok içinde iki yana yaslı.
+   (Başlığı da iki yana yaslamak için h1'e .hero__intro p ile aynı kuralları verin.) */
 .hero__intro {
+  width: 100%;
+  max-width: 56rem;
   display: flex;
   flex-direction: column;
   gap: var(--space-md);
+}
+.hero__intro h1 {
+  text-align: center;
+  text-wrap: balance;
+}
+.hero__intro p {
+  text-align: justify;
+  text-align-last: center;
+  hyphens: auto;
 }
 .hero__filters {
   display: flex;
   flex-wrap: wrap;
   align-items: center;
+  justify-content: center;
   gap: var(--space-sm);
 }
 
@@ -627,11 +648,7 @@ img, svg { display: block; max-width: 100%; }
 }
 
 @media (min-width: 1024px) {
-  .hero__top,
   .store-band__inner { grid-template-columns: repeat(12, 1fr); }
-
-  .hero__intro    { grid-column: span 8; }
-  .hero__filters  { grid-column: span 4; justify-content: flex-end; }
 
   .app-grid { grid-template-columns: repeat(3, 1fr); }
 

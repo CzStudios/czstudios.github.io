@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CZ Studios — Mobil Uygulama Vitrini</title>
+  <meta name="description" content="CZ Studios'un mobil uygulamaları: Puzzle Duck yapboz oyunu, TestMind sınav hazırlama uygulaması ve çok yakında Zikrullah. Google Play'den hemen indirin.">
+  <meta name="theme-color" content="#005037">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Lato:wght@400;700&amp;family=Red+Hat+Mono:wght@500&amp;family=Syne:wght@700&amp;display=swap" rel="stylesheet">
+  <!-- Yalnızca sayfada kullanılan ikonlar yüklenir (isimler alfabetik olmalı) -->
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@24,400,0,0&amp;icon_names=apps,mosque,play_arrow,schedule&amp;display=block" rel="stylesheet">
+
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="page">
+
+    <!-- Üst gezinme -->
+    <header class="site-header">
+      <div class="container site-header__inner">
+        <a href="#vitrin" class="brand">
+          <div class="brand__mark">
+            <span class="material-symbols-outlined icon--md" aria-hidden="true">apps</span>
+          </div>
+          <div class="brand__text">
+            <span class="t-title-md">CZ Studios</span>
+            <span class="t-body-sm text-muted">Mobil Uygulamalar</span>
+          </div>
+        </a>
+      </div>
+    </header>
+
+    <main>
+      <!-- Hero + uygulama vitrini -->
+      <section id="vitrin" class="container hero">
+        <div class="hero__top">
+          <div class="hero__intro">
+            <h1 class="t-display text-balance">Oyun, dini ve eğitim uygulamalarımız tek vitrinde.</h1>
+            <p class="t-body-lg text-muted prose-width text-pretty">Keyifli vakit geçirten oyunlardan öğrenmeyi kolaylaştıran araçlara kadar mobil uygulamalarımızı inceleyin ve Google Play'den doğrudan indirin.</p>
+          </div>
+
+          <!-- Kategori filtreleri (Tümü sayısı JS ile otomatik doldurulur) -->
+          <div class="hero__filters" role="group" aria-label="Kategori filtreleri">
+            <button type="button" class="chip t-label-lg" data-filter="all" aria-pressed="true">Tümü</button>
+            <button type="button" class="chip t-label-lg" data-filter="oyun" aria-pressed="false">Oyun</button>
+            <button type="button" class="chip t-label-lg" data-filter="dini" aria-pressed="false">Dini</button>
+            <button type="button" class="chip t-label-lg" data-filter="egitim" aria-pressed="false">Eğitim</button>
+          </div>
+        </div>
+
+        <!-- Uygulama ızgarası -->
+        <div id="app-grid" class="app-grid">
+
+          <!-- Uygulama 1: Puzzle Duck (Oyun) -->
+          <article class="app-card" data-category="oyun">
+            <div class="app-card__body">
+              <header class="app-card__header">
+                <div class="app-card__identity">
+                  <img class="app-icon" src="https://play-lh.googleusercontent.com/vGrXnmj21SvSyCVM5ggBh4rVLNRbctpi2kWnjFq1vUhwoU7cgJgPU23LOy5fmp_eUju6ALdxF7UTgYIFnL773A=s128" alt="Puzzle Duck uygulama ikonu" width="64" height="64">
+                  <div class="app-card__meta">
+                    <h2 class="t-title-lg">Puzzle Duck</h2>
+                    <div class="app-card__stats">
+                      <span class="t-mono-sm app-card__rating" aria-label="5 üzerinden 4,9 puan">4.9 ★</span>
+                      <span class="t-mono-sm text-muted">50+ indirme</span>
+                    </div>
+                  </div>
+                </div>
+                <span class="badge t-label-md">Oyun</span>
+              </header>
+
+              <p class="app-card__desc t-body-md text-muted text-pretty">
+                Yüksek kaliteli fotoğraflar ve rahatlatıcı müziklerle yapboz keyfi. 2×2, 3×3 ve 4×4 zorluk seviyeleri, dört farklı müzik modu, dünya ve ülke liderlik tabloları ile Bronz'dan Elmas'a rozetler.
+              </p>
+
+              <div class="preview">
+                <div class="preview__frame">
+                  <img class="preview__img screen-slot-img" src="https://play-lh.googleusercontent.com/q5qG0VRSSltmK4vMpqUc_z5Ll_w_G9UN1yBbLIHrWavSxXbwUqXfgOJjye-9zAntQdcGdT6fW6B6A3E07IC4lg=h800" alt="Puzzle Duck ekran görüntüsü 1" loading="lazy">
+                </div>
+
+                <div class="slot-tabs" role="tablist" aria-label="Puzzle Duck ekran görüntüleri">
+                  <button type="button" role="tab" aria-selected="true" class="slot-tab t-label-md" data-src="https://play-lh.googleusercontent.com/q5qG0VRSSltmK4vMpqUc_z5Ll_w_G9UN1yBbLIHrWavSxXbwUqXfgOJjye-9zAntQdcGdT6fW6B6A3E07IC4lg=h800" data-alt="Puzzle Duck ekran görüntüsü 1">Ekran 1</button>
+                  <button type="button" role="tab" aria-selected="false" class="slot-tab t-label-md" data-src="https://play-lh.googleusercontent.com/ETSu2BvAu6aeSwqs9PkHd4JxXMT14NNkVEFYbz0NSmwAykZVzMg0yoCsJ38TcJrSDTuzvsbpiSSpPgW5C_54=h800" data-alt="Puzzle Duck ekran görüntüsü 2">Ekran 2</button>
+                  <button type="button" role="tab" aria-selected="false" class="slot-tab t-label-md" data-src="https://play-lh.googleusercontent.com/BumF7XDVUmgDiwJzYowcqFbqoskzIWNIxX9FMw1FIbofATUowAZ_Ps-JRbHfN_iwzMJcrz7ohXVl4wKhAAadEkM=h800" data-alt="Puzzle Duck ekran görüntüsü 3">Ekran 3</button>
+                </div>
+              </div>
+            </div>
+
+            <footer class="app-card__footer">
+              <a href="https://play.google.com/store/apps/details?id=com.puzzleduck.game&amp;hl=tr" target="_blank" rel="noopener" class="btn btn--primary btn--block t-label-lg">
+                <span class="material-symbols-outlined icon--sm" aria-hidden="true">play_arrow</span>
+                <span>Google Play'den İndir</span>
+              </a>
+            </footer>
+          </article>
+
+          <!-- Uygulama 2: Zikrullah (Dini) — YAKINDA
+               Yayınlanınca: ikon yer tutucusunu <img class="app-icon">, "Yakında" panelini
+               ekran görüntüsü sekmeleriyle, alttaki butonu Google Play linkiyle değiştirin
+               ve "Yakında" rozetini silin. -->
+          <article class="app-card" data-category="dini">
+            <div class="app-card__body">
+              <header class="app-card__header">
+                <div class="app-card__identity">
+                  <div class="app-icon app-icon--placeholder" aria-hidden="true">
+                    <span class="material-symbols-outlined icon--lg">mosque</span>
+                  </div>
+                  <div class="app-card__meta">
+                    <h2 class="t-title-lg">Zikrullah</h2>
+                    <div class="app-card__stats">
+                      <span class="t-mono-sm text-muted">Android</span>
+                    </div>
+                  </div>
+                </div>
+                <div class="app-card__badges">
+                  <span class="badge t-label-md">Dini</span>
+                  <span class="badge badge--soon t-label-md">Yakında</span>
+                </div>
+              </header>
+
+              <p class="app-card__desc t-body-md text-muted text-pretty">
+                Günlük zikir ve tesbihatlarınıza eşlik edecek yeni uygulamamız Zikrullah çok yakında Google Play'de. Yayınlandığında ilk siz haberdar olmak için geliştirici sayfamızı takip edin.
+              </p>
+
+              <div class="preview">
+                <div class="preview__frame preview__frame--soon">
+                  <span class="material-symbols-outlined icon--lg preview__icon" aria-hidden="true">schedule</span>
+                  <span class="t-title-md">Çok yakında</span>
+                  <p class="t-body-sm preview__desc">Ekran görüntüleri uygulama yayınlandığında burada olacak.</p>
+                </div>
+              </div>
+            </div>
+
+            <footer class="app-card__footer">
+              <span class="btn btn--disabled btn--block t-label-lg" aria-disabled="true">
+                <span class="material-symbols-outlined icon--sm" aria-hidden="true">schedule</span>
+                <span>Yakında Google Play'de</span>
+              </span>
+            </footer>
+          </article>
+
+          <!-- Uygulama 3: TestMind (Eğitim) -->
+          <article class="app-card" data-category="egitim">
+            <div class="app-card__body">
+              <header class="app-card__header">
+                <div class="app-card__identity">
+                  <img class="app-icon" src="https://play-lh.googleusercontent.com/BscuNVLZBPixeZ94vJyjEoUpi-kRoD_uFfSCD0CP3ZHqJesHBLUsKByGdhUpG9sJQfoec_AQTB2COGWxGyRRrg=s128" alt="TestMind uygulama ikonu" width="64" height="64">
+                  <div class="app-card__meta">
+                    <h2 class="t-title-lg">TestMind</h2>
+                    <div class="app-card__stats">
+                      <span class="t-mono-sm app-card__rating">Yeni</span>
+                      <span class="t-mono-sm text-muted">10+ indirme</span>
+                    </div>
+                  </div>
+                </div>
+                <span class="badge t-label-md">Eğitim</span>
+              </header>
+
+              <p class="app-card__desc t-body-md text-muted text-pretty">
+                Kendi sınavlarınızı hazırlayın: soruları tek tek yazın ya da CSV şablonuyla toplu yükleyin. 4 veya 5 şıklı sorular, süreli test çözme, doğru/yanlış istatistikleri ve geçmiş sonuçlar. Türkçe, İngilizce ve Rusça.
+              </p>
+
+              <div class="preview">
+                <div class="preview__frame">
+                  <img class="preview__img screen-slot-img" src="https://play-lh.googleusercontent.com/Z5FJ46mLeycrM0B-yjCqjKYOYuIxTH20KBbH0etwS3uH8-1yurZXNI9HmrjKL0wSq4ZB8kkSjwEC6ZOLnU-5=h800" alt="TestMind ekran görüntüsü 1" loading="lazy">
+                </div>
+
+                <div class="slot-tabs" role="tablist" aria-label="TestMind ekran görüntüleri">
+                  <button type="button" role="tab" aria-selected="true" class="slot-tab t-label-md" data-src="https://play-lh.googleusercontent.com/Z5FJ46mLeycrM0B-yjCqjKYOYuIxTH20KBbH0etwS3uH8-1yurZXNI9HmrjKL0wSq4ZB8kkSjwEC6ZOLnU-5=h800" data-alt="TestMind ekran görüntüsü 1">Ekran 1</button>
+                  <button type="button" role="tab" aria-selected="false" class="slot-tab t-label-md" data-src="https://play-lh.googleusercontent.com/gTTCdGHvxISa0dM5aRV3QehC9fDUhfyfcQLXNQKnkxKliFWhs8wivsUwosnChrjGY5_rfeVke6qjFfPTwBjvYw=h800" data-alt="TestMind ekran görüntüsü 2">Ekran 2</button>
+                  <button type="button" role="tab" aria-selected="false" class="slot-tab t-label-md" data-src="https://play-lh.googleusercontent.com/1fsRTpu650Z8XWzVuqgZnbMGZUNJZBzZCU_ovAjtSsS_vdiWzXECMQyyhreLNQeBMPChoWLSuDB9LLkT_gbV56k=h800" data-alt="TestMind ekran görüntüsü 3">Ekran 3</button>
+                </div>
+              </div>
+            </div>
+
+            <footer class="app-card__footer">
+              <a href="https://play.google.com/store/apps/details?id=com.testmind.app&amp;hl=tr" target="_blank" rel="noopener" class="btn btn--primary btn--block t-label-lg">
+                <span class="material-symbols-outlined icon--sm" aria-hidden="true">play_arrow</span>
+                <span>Google Play'den İndir</span>
+              </a>
+            </footer>
+          </article>
+
+        </div>
+      </section>
+
+      <!-- Mağaza bağlantıları bandı -->
+      <section id="magaza-baglantilari" class="store-band">
+        <div class="container store-band__inner">
+          <div class="store-band__content">
+            <h2 class="t-headline text-balance">Tüm uygulamalarımız Google Play'de.</h2>
+            <p class="t-body-md text-muted prose-width text-pretty">
+              Yeni uygulamalarımızı ve güncellemeleri takip etmek için geliştirici sayfamızı ziyaret edebilir veya destek ekibimize doğrudan ulaşabilirsiniz.
+            </p>
+          </div>
+
+          <div class="store-band__actions">
+            <a href="https://play.google.com/store/apps/dev?id=6115017218627297505&amp;hl=tr" target="_blank" rel="noopener" class="btn btn--primary btn--lg t-label-lg">
+              <span class="material-symbols-outlined icon--sm" aria-hidden="true">play_arrow</span>
+              <span>Google Play Geliştirici Sayfası</span>
+            </a>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- Alt bilgi -->
+    <footer class="site-footer">
+      <div class="container site-footer__inner">
+        <span class="t-body-sm text-muted">2026 © CZ Studios / Tüm hakları saklıdır.</span>
+        <nav class="site-footer__links" aria-label="Alt bağlantılar">
+          <a href="gizlilik.html" class="t-label-md">Gizlilik Politikası</a>
+          <a href="mailto:cz.games.team@gmail.com" class="t-label-md">İletişim</a>
+        </nav>
+      </div>
+    </footer>
+
+  </div>
+
+  <script>
+    (function () {
+      const chips = document.querySelectorAll('.chip[data-filter]');
+      const cards = document.querySelectorAll('.app-card');
+
+      // "Tümü" etiketine uygulama sayısını otomatik yaz
+      const allChip = document.querySelector('.chip[data-filter="all"]');
+      if (allChip) allChip.textContent = 'Tümü (' + cards.length + ')';
+
+      // Kategori filtresi — görünüm aria-pressed üzerinden CSS ile yönetilir
+      chips.forEach((chip) => {
+        chip.addEventListener('click', () => {
+          const category = chip.dataset.filter;
+          chips.forEach((c) => c.setAttribute('aria-pressed', String(c === chip)));
+          cards.forEach((card) => {
+            card.hidden = !(category === 'all' || card.dataset.category === category);
+          });
+        });
+      });
+
+      // Ekran görüntüsü sekmeleri — tıklanan sekmenin görselini gösterir
+      cards.forEach((card) => {
+        const tabs = card.querySelectorAll('.slot-tab');
+        const img = card.querySelector('.screen-slot-img');
+
+        tabs.forEach((tab) => {
+          tab.addEventListener('click', () => {
+            tabs.forEach((t) => t.setAttribute('aria-selected', String(t === tab)));
+            if (img && tab.dataset.src) {
+              img.src = tab.dataset.src;
+              img.alt = tab.dataset.alt || '';
+            }
+          });
+        });
+      });
+    })();
+  </script>
+</body>
+</html>
